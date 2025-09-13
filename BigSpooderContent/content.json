@@ -1,0 +1,18 @@
+{
+  "$schema": "https://smapi.io/schemas/content-patcher.json",
+  "Format": "2.8.0",
+  "Changes": [
+    {
+      "Action": "Load",
+      "Target": "Characters\\Monsters\\{{ModId}}_DollSpider",
+      "FromFile": "assets/dollspider.png"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Monsters",
+      "Entries": {
+        "{{ModId}}_DollSpider": "200/15/0/0/false/0/769 .75 769 .1 337 .002 336 .01 335 .02 334 .04 203 .04 108 .003 -4 .1 98 .005 99 .001 74 .0005/2/.1/8/3/.0/true/15/{{ModId}}_DollSpider",
+      }
+    }
+  ]
+}

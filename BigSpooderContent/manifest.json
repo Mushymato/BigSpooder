@@ -1,0 +1,19 @@
+{
+    "Name": "[🕷️] Big Spooder",
+    "Author": "mushymato",
+    "Version": "1.0.0",
+    "Description": "Big Spooder",
+    "UniqueID": "mushymato.BigSpooder.Content",
+    "MinimumApiVersion": "4.0.0",
+    "UpdateKeys": [
+        "???"
+    ],
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher"
+    },
+    "Dependencies": [
+        {
+            "UniqueID": "mushymato.BigSpooder"
+        }
+    ]
+}
